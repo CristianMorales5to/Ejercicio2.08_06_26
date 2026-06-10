@@ -1,0 +1,49 @@
+body{
+    font-family: 'Lora',serif;
+    background-color: #fafafa;
+}
+p{
+    font-family: 'Lora',serif;
+    font-size: 1.15rem;
+    line-height: 1.65;
+    text-align: justify;
+    color: #1e293b;
+}
+
+.categoria-etiqueta{
+font-family: 'Oswald',sans-serif;
+font-size: 0.85rem;
+color: #475569;
+text-transform: uppercase;
+letter-spacing: 4px;
+}
+
+h1{
+    font-size: 2.8rem;
+    color: #581c87;
+    font-weight: 700;
+}
+
+h2,h3{
+    font-family: 'Oswald',sans-serif;
+    text-transform: capitalize;
+    color: #7e22ce;
+}
+
+.datos-adicionales{
+    background-color: #f3e8ff;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+a{
+    text-decoration: underline;
+    color: #000000;
+    font-weight: bold;
+}
+
+mark{
+    background-color: #7e22ce;
+    color: #ffffff;
+    font-weight: bold;
+}
